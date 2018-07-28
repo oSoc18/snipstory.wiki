@@ -1,1 +1,1 @@
-Welcome to the snipstory wiki!
+This wiki is a modified version of [oSoc17 snipstory](https://github.com/oSoc17/snipstory).
